@@ -1,4 +1,4 @@
-# Good moments with friends in France and Italy  :)
+# Good moments in France and Italy  :)
 
 ## The Argentine-Slovak team reaching the clouds of the wonderful Italian sky
 Via ferrata de Sant'Antone
