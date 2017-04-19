@@ -9,7 +9,7 @@ Via ferrata de Sant'Antone
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0355.JPG)
 
 ## The day that we conquer an island and we discover traces of an ancient civilization!
-Cachatec island in "La Garonne" river the Toulouse 
+Cachatec island in "La Garonne" river of Toulouse (the pink city) 
 ### STEP 1: Take the firm actions towards the mission
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3180.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3181.JPG)
