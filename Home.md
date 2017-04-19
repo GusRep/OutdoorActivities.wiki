@@ -10,7 +10,7 @@ Via ferrata de Sant'Antone
 
 ## The day that we conquer an island and we discover traces of an ancient civilization!
 Cachatec island in "La Garonne" river the Toulouse 
-### STEP 1: Take the firm actions towards the adventure
+### STEP 1: Take the firm actions towards the mission
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3180.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3181.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3185.JPG)
@@ -21,11 +21,11 @@ Cachatec island in "La Garonne" river the Toulouse
 ### to conquer through sky !
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3280.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3287.JPG)
-### STEP 3: Party 
+### STEP 3: Party in our island :)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3239.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3216.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3227.JPG)
-> Experiencing secondary effects of the mysterious green light :)
+### Experiencing secondary effects of the mysterious green light :)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3202.JPG)
 ### STEP 4: Discovery of previous civilization traces
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3258.JPG)
