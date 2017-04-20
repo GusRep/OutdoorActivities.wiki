@@ -7,6 +7,18 @@ Via ferrata de Sant'Antone
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08039.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08031.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0355.JPG)
+### Triathlon de Toulouse 
+After four months of intensive preparation, the day arrived. Anyway, the most important is to finish it  :-)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0155.JPG)
+### Lovely motivations, Hehehe
+![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0072.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8960.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0696.JPG)
+### Vite vite mon pote
+![](https://github.com/GusRep/OutdoorActivities/blob/master/20130921232111-18def8eb-la.jpg)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_2662.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_0227.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8916.JPG)
 
 ## The day that we conquer an island and we discover traces of an ancient civilization!
 Cachatec island in "La Garonne" river of Toulouse (the pink city) 
@@ -50,19 +62,6 @@ Pure adrenaline !!!
 Thanks prof  ;)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC01956.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/P6080076.JPG)
-
-### Triathlon de Toulouse 
-After four months of intensive preparation, the day arrived. Anyway, the most important is to finish it  :-)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0155.JPG)
-### Lovely motivations, Hehehe
-![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0072.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8960.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0696.JPG)
-### Vite vite mon pote
-![](https://github.com/GusRep/OutdoorActivities/blob/master/20130921232111-18def8eb-la.jpg)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_2662.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_0227.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8916.JPG)
 
 ## La prise de la Bastille
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-10.jpg)
@@ -144,7 +143,6 @@ Near Grenoble
 ### From the boat, feeling the strong falls
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/2014_0520_140418_053.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/2014_0520_135537_026.JPG)
-
 ## Week of Kitesurf  
 With the prof, a giant :-)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_0206.JPG)
