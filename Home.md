@@ -61,7 +61,6 @@ Ready...
 Pure adrenaline !!!
 Thanks prof  ;)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC01956.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/P6080076.JPG)
 
 ## La prise de la Bastille
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-10.jpg)
