@@ -58,19 +58,6 @@ Pure adrenaline !!!
 Thanks prof  ;)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC01956.JPG)
 
-## La prise de la Bastille
-![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-10.jpg)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9574.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9577.JPG)
-First time of Iulia, very well !
-![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-7.jpg)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9610.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-5.jpg)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-36.jpg)
-Tired but very happy. 
-Even, Andrés that is a bit wet. Hehehe
-![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-50.jpg)
-
 ## Canyoning - Notre réussite avec le Patch Santè  :-)
 Magnifiche gole, pietre aguzze come rasoi e acqua gelata e limpida come solo acqua di rocca puo essere, con il sottofondo musicale del gorgolio impetuoso che via via si fa piu forte quando i dislivelli aumentano. Luoghi onirici fuori dal tempo, dove pero non conviene sognare ma darsi da fare e cordinarsi per non cadere rovinosamente in acqua con tutta la ciurma. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_4502.JPG)
@@ -94,6 +81,19 @@ Salire sull'olimpo, lentamente, assaporando il lento scorrere del tempo, e poi s
 ### Le Fondue du montagne
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN5974.JPG)
 
+
+## La prise de la Bastille
+![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-10.jpg)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9574.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9577.JPG)
+First time of Iulia, very well !
+![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-7.jpg)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9610.JPG)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-5.jpg)
+![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-36.jpg)
+Tired but very happy. 
+Even, Andrés that is a bit wet. Hehehe
+![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-50.jpg)
 
 ## Looking for Nessie (Loch Ness Monster) 
 Plongée sous-marine à Grenoble
