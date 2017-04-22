@@ -2,6 +2,7 @@
 
 ## The Argentine-Slovak team reaching the clouds of the wonderful Italian sky
 Via ferrata de Sant'Antone
+Direttamente dalla terra di Diego Armando Maradona, Gustavo Lima che non possiede il piede sinistro del pibe de oro e nemmeno il destro, ma con il suo stesso estro dedicato non al mondo del calcio ma al mondo dell'avventura. Una personalita a tinte policrome che si ritaglia uno spazio ricolmo d'estetica nella magnifica cornice della terra di Lucca, ricca di profumi e sapori e di illibati paesaggi. Con l'aiuto del suo fidato Sancho Panza, amico sloveno Taddei, un moderno don chisciotte alla ricerca di nuove avventure montane in mondi da fiaba ricolmi d'estetica. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0374.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08020.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08039.JPG)
@@ -9,6 +10,7 @@ Via ferrata de Sant'Antone
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0355.JPG)
 ### Triathlon de Toulouse 
 After four months of intensive preparation, the day arrived. Anyway, the most important is to finish it  :-)
+Dicono che tre sia il numero perfetto, come perfetto deve essere l'impegno per prepararsi a questa magnifica disciplina. Sacrificio ed impegno, coadiuvato dai calcoli su forza e potenza, calorie ingerite e dissipate che solo un vero ingegnere puo concepire. Le 3 discipline non sono altro che manifestazioni diverse di un'unica grande competizione che vede nel proprio baricentro sempre la volonta di fare bene in ogni situazione a presceindere dal risultato finale, con un aiuto inaspettato da moderne Venere che riscladano i cuori e rinfrescano l'anima. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0155.JPG)
 ### Lovely motivations, Hehehe
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0072.JPG)
@@ -22,6 +24,7 @@ After four months of intensive preparation, the day arrived. Anyway, the most im
 
 ## The day that we conquer an island and we discover traces of an ancient civilization!
 Cachatec island in "La Garonne" river of Toulouse (the pink city) 
+Moderni Indiana Jones, un gruppo di ragazzi armati di voglia di conoscere e divertirsi alla ricerca di nuovi posti,massima coordinazione come una truppa d'elite dell'esercito dei marines si cimentano alla scoperta di loro stessi e poi di questa parva ma stupenda isola, che rivelera la sua intimita a notte inoltrata. Valori fondementali come spirito di cooperazione ed amicizia daranno una dolce sfumatore di colore a questa nuova avventura. 
 ### STEP 1: Take the firm actions towards the mission
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3180.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3181.JPG)
@@ -51,6 +54,7 @@ Plongée sous-marine à Grenoble
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/10420212_10154598089545473_9013897826692099263_n.jpg)
 
 ## My fist flight !
+Un moderno Icaro, alla ricerca di correnti ascenzionali per salire in alto e poi scendere dolcemnte cullato dalla musica del silenzio ed accarezzato dalla tiepida brezza che bacia le gote. Volare non  e piu un sogno ma una necessita per far correre veloci i pensieri e dare sfogo alle propire fantasie.
 Fabulous moments of team working going up and down hill with with 30kg of equipment... and from 6am!
 Hahaha all for the preparation for the first flight :)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC02065.JPG)
@@ -77,6 +81,7 @@ Even, Andrés that is a bit wet. Hehehe
 
 ## Canyoning
 Fête pour notre réussite avec le Patch Santè  :-)
+Magnifiche gole, pietre aguzze come rasoi e acqua gelata e limpida come solo acqua di rocca puo essere, con il sottofondo musicale del gorgolio impetuoso che via via si fa piu forte quando i dislivelli aumentano. Luoghi onrici fuori dal tempo, dove pero non conviene sognare ma darsi da fare e cordinarsi per non cadere rovinosamente in acqua con tutta la ciurma. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_4502.JPG)
 Our expert guide !
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/IMG_4529.JPG)
@@ -104,6 +109,8 @@ Near Grenoble
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/001.jpg)
 
 ## Sky holidays in the Pireneos Mountain
+Giganti bianchi, maestose cime imbiancate, aria limpida e chiara che riempie i polmoni e calma lo spirito. 
+Salire sull'olimpo, lentamente, assaporando il lento scorrere del tempo, e poi scendere velocemente come acquile in picchiata, discese al cardiopalmo, improvvisi cambi di direzione contro la forza di grafita ed al limite delle leggi della fisica, per mettere alla prova la propria attrezzatura, per mettere alla prova se stessi, per provarsi, cercando di spostare sempre un po piu in la il proprio limite. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/P1110261.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN5960.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN5983.JPG)
