@@ -1,7 +1,7 @@
 # Good moments in France and Italy  :)
 
 ## The Argentine-Slovak team reaching the clouds of the wonderful Italian sky
-Via ferrata de Sant'Antone
+Via ferrata de Sant'Antone<\n>
 Direttamente dalla terra di Diego Armando Maradona, Gustavo Lima che non possiede il piede sinistro del pibe de oro e nemmeno il destro, ma con il suo stesso estro dedicato non al mondo del calcio ma al mondo dell'avventura. Una personalita a tinte policrome che si ritaglia uno spazio ricolmo d'estetica nella magnifica cornice della terra di Lucca, ricca di profumi e sapori e di illibati paesaggi. Con l'aiuto del suo fidato Sancho Panza, amico sloveno Taddei, un moderno don chisciotte alla ricerca di nuove avventure montane in mondi da fiaba ricolmi d'estetica. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0374.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08020.JPG)
