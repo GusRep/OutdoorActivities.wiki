@@ -111,7 +111,7 @@ All the rest like Allan, hahaha
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN6531.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN6542.JPG)
 
-## Ferata Prevol
+## Ferata Prevol (Venezuela-Argentina-Colombia-Brasil)
 Near Grenoble
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/10361654_10154206896160473_670577101_o.jpg)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/10362677_10154206896095473_1685462353_n.jpg)
@@ -126,7 +126,7 @@ Near Grenoble
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/P6080076.JPG)
 
 ## Paragliding in Luchon
-## Awesome place
+### Awesome place
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8799.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8800.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8808.JPG)
@@ -137,8 +137,10 @@ Near Grenoble
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8829.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN8831.JPG)
 
-### La triple frontera: Argentina-Brasil-Uruguay
+## La triple frontera: Argentina-Brasil-Uruguay
+Un lugar único en el que confluyen tres países con culturas muy diversas, en el cual se celebra la riqueza de la diversidad y del mutuo entendimento :)  
 ### Hito Argentinoooo
+Moderno monumento en el que a partir de las 20hs proyecta hologramas tridimensionales sobre una nuve de finísimas gotas de agua!
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/2014_0521_211340_007.JPG)
 ### Iguazú falls with my bro
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/2014_0520_152526_020.JPG)
