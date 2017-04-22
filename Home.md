@@ -7,8 +7,8 @@ Uno spazio ricolmo d'estetica nella magnifica cornice della terra di Lucca, ricc
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08020.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08039.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC08031.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN0355.JPG)
-### Triathlon de Toulouse 
+
+## Triathlon de Toulouse 
 Dicono che tre sia il numero perfetto, come perfetto deve essere l'impegno per prepararsi a questa magnifica disciplina. Sacrificio ed impegno, coadiuvato dai calcoli su forza e potenza, calorie ingerite e dissipate che solo un vero ingegnere puo concepire. Le 3 discipline non sono altro che manifestazioni diverse di un'unica grande competizione che vede nel proprio baricentro sempre la volonta di fare bene in ogni situazione a presceindere dal risultato finale. 
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/TriTLSE13-0155.JPG)
 ### Un aiuto inaspettato da moderne Venere che riscladano i cuori e rinfrescano l'anima  :)
@@ -26,7 +26,6 @@ Cachatec island in "La Garonne" river of Toulouse (the pink city)
 Moderni Indiana Jones, un gruppo di ragazzi armati di voglia di conoscere e divertirsi alla ricerca di nuovi posti, massima coordinazione come una truppa d'elite dell'esercito dei marines si cimentano alla scoperta di loro stessi e poi di questa parva ma stupenda isola, che rivelera la sua intimita a notte inoltrata. Valori fondementali come spirito di cooperazione ed amicizia daranno una dolce sfumatura di colore a questa nuova avventura. 
 ### STEP 1: Firm actions towards the mission
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3180.JPG)
-![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3181.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3185.JPG)
 ### STEP 2: Spiting the team to conquer through water and ...
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3259.JPG)
