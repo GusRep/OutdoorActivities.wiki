@@ -45,10 +45,10 @@ Moderni Indiana Jones, un gruppo di ragazzi armati di voglia di conoscere e dive
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3300.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN3250.JPG)
 
-## My fist flight !
+## Paragliding: My fist flight !
 Un moderno Icaro, alla ricerca di correnti ascenzionali per salire in alto e poi scendere dolcemente cullato dalla musica del silenzio ed accarezzato dalla tiepida brezza che bacia le gote. Volare non e piu un sogno ma una necessita per far correre veloci i pensieri e dare sfogo alle propire fantasie.
 
-Hahaha all for the preparation for the first flight :)
+Teachers and rookies for our first flight :)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC02065.JPG)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN9408.JPG)
 Ready...
@@ -57,13 +57,6 @@ Ready...
 Pure adrenaline !!!
 Thanks prof  ;)
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSC01956.JPG)
-
-
-## Looking for Nessie (Loch Ness Monster) 
-Plongée sous-marine à Grenoble
-![](https://github.com/GusRep/OutdoorActivities/blob/master/10628601_10154598101330473_7917370774200876432_n.jpg)
-### Here it is !!!
-![](https://github.com/GusRep/OutdoorActivities/blob/master/10420212_10154598089545473_9013897826692099263_n.jpg)
 
 ## La prise de la Bastille
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/via_ferrata_bastille_090814-10.jpg)
@@ -100,6 +93,14 @@ Salire sull'olimpo, lentamente, assaporando il lento scorrere del tempo, e poi s
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/P1110252.JPG)
 ### Le Fondue du montagne
 ![](https://github.com/GusRep/OutdoorActivities/blob/master/DSCN5974.JPG)
+
+
+## Looking for Nessie (Loch Ness Monster) 
+Plongée sous-marine à Grenoble
+![](https://github.com/GusRep/OutdoorActivities/blob/master/10628601_10154598101330473_7917370774200876432_n.jpg)
+### Here it is !!!
+![](https://github.com/GusRep/OutdoorActivities/blob/master/10420212_10154598089545473_9013897826692099263_n.jpg)
+
 
 ## Wakeboard - Lac de l'Isle jourdain
 Toulouse, la classe!
